@@ -42,6 +42,7 @@ KEYWORDS = [
     "Secretaria da Segurança Pública", #"Segurança Pública",
     "PCC", "CV", "PGR", "STF",
     "Ibama", "transporte clandestino", "ovos de aves",
+    "94ª",
 ]
 
 # 3. PushPlus 的 Token（填入你在 pushplus.plus 获取的 Token）
